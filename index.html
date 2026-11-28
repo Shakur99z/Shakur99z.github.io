@@ -1,8 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000" id="theme-color">
+<script>
+try { const saved = localStorage.getItem("portfolio-appearance"); if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved; } catch (_) {}
+document.getElementById("theme-color").content = document.documentElement.dataset.theme === "light" ? "#ffffff" : "#000000";
+</script>
 <meta name="description" content="Williams — software developer. Selected work in financial exchange, commerce and mobile applications.">
 <title>Williams — Software Developer</title>
 <link rel="canonical" href="https://shakur99z.github.io/">
@@ -11,14 +16,16 @@
 <meta property="og:description" content="Selected projects: SPERGY, OSAS and SOTTLE.">
 <meta property="og:url" content="https://shakur99z.github.io/">
 <style>
-:root{color-scheme:light dark;--bg:#f8f8f6;--fg:#20211f;--muted:#565b56;--line:#dcded9;--card:#fff;--accent:#215e4c;--max:1080px}
-@media(prefers-color-scheme:dark){:root{--bg:#141614;--fg:#f0f1ee;--muted:#b2b8b1;--line:#363a35;--card:#1c1f1c;--accent:#9bd6bd}}
+:root{color-scheme:dark;--bg:#000000;--fg:#ffffff;--muted:#b3b3b3;--line:#333333;--card:#0c0c0c;--accent:#ffffff;--max:1080px}
+:root[data-theme="light"]{color-scheme:light;--bg:#ffffff;--fg:#000000;--muted:#555555;--line:#dedede;--card:#ffffff;--accent:#000000}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}header,main,footer{max-width:var(--max);margin:auto;padding-left:32px;padding-right:32px}header{display:flex;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px;border-bottom:1px solid var(--line);gap:20px}header a{color:var(--fg);text-decoration:none}nav{display:flex;gap:24px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted)}.wordmark{font-size:19px;font-weight:650;letter-spacing:-.04em}.hero{padding:94px 0 80px;max-width:780px}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,6.5vw,72px);line-height:1.07;letter-spacing:-.065em;font-weight:650;margin:16px 0 24px}h2{font-size:30px;letter-spacing:-.045em;line-height:1.2}h3{font-size:clamp(26px,4vw,40px);letter-spacing:-.04em;line-height:1.12}.intro{font-size:20px;max-width:680px;color:var(--muted)}.hero-links{display:flex;gap:24px;flex-wrap:wrap;margin-top:30px}.hero-links a{font-weight:600}.section-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:24px;margin-bottom:26px;gap:16px}.section-head span{font-size:13px;color:var(--muted)}.work{display:grid;gap:18px}.project{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2.1fr);gap:30px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:34px}.project-label{font-size:12px;color:var(--muted);margin-bottom:12px}.project-summary{color:var(--muted);margin:8px 0 16px}.stack{font-size:13px;color:var(--muted);margin-top:20px}.project-link{display:inline-block;margin-top:12px;font-size:14px;font-weight:600}.status{font-size:12px;display:inline-block;margin-top:14px;color:var(--muted)}.details{margin-top:12px}.details summary{cursor:pointer;font-weight:600;color:var(--accent);font-size:14px}.details p{margin-top:10px;color:var(--muted)}.about{margin-top:68px;margin-bottom:68px}.about p{max-width:720px;margin-top:14px;color:var(--muted)}.contact{border-top:1px solid var(--line);padding:32px 0 64px}.contact p{color:var(--muted);margin:12px 0 18px}footer{padding-top:20px;padding-bottom:28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.skip{position:absolute;left:12px;top:-60px}.skip:focus{top:12px;background:var(--card);padding:8px}@media(max-width:640px){header,main,footer{padding-left:20px;padding-right:20px}header{align-items:flex-start;flex-wrap:wrap}nav{gap:16px}.hero{padding:60px 0 48px}.intro{font-size:18px}.project{grid-template-columns:1fr;gap:14px;padding:23px}.section-head{align-items:flex-start}.about{margin:44px 0}}
+
+.theme-switch{display:flex;align-items:center;gap:3px;padding:3px;border:1px solid var(--line);border-radius:999px;flex-shrink:0}.theme-switch button{appearance:none;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12px;font-weight:600;cursor:pointer;padding:7px 12px;line-height:1.3}.theme-switch button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}.theme-switch button:focus-visible{outline:2px solid var(--fg);outline-offset:3px}.header-controls{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.project{scroll-margin-top:24px}@media(max-width:640px){.header-controls{gap:14px;width:100%;justify-content:space-between}.theme-switch button{padding:7px 10px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><a class="wordmark" href="./">Williams.</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/Shakur99z">GitHub</a><a href="#contact">Contact</a></nav></header>
+<header><a class="wordmark" href="./">Williams.</a><div class="header-controls"><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/Shakur99z">GitHub</a><a href="#contact">Contact</a></nav><div class="theme-switch" role="group" aria-label="Appearance"><button type="button" data-mode="dark" aria-pressed="true">Dark</button><button type="button" data-mode="light" aria-pressed="false">White</button></div></div></header>
 <main id="main">
 <section class="hero" aria-labelledby="intro-title">
 <p class="eyebrow">Software developer</p>
@@ -47,5 +54,19 @@
 <section class="contact" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Get in touch</h2><p>For project enquiries or collaboration:</p><a href="mailto:1ndonlyleo@gmail.com">Email</a> · <a href="https://github.com/Shakur99z">GitHub</a></section>
 </main>
 <footer><span>Williams · Portfolio</span><span><a href="https://github.com/Shakur99z/Shakur99z.github.io">Website source</a> · <a href="#main">Back to top</a></span></footer>
+<script>
+(function () {
+  const root = document.documentElement;
+  const buttons = document.querySelectorAll(".theme-switch button");
+  function setTheme(mode, save) {
+    root.dataset.theme = mode;
+    buttons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.mode === mode)));
+    document.getElementById("theme-color").content = mode === "light" ? "#ffffff" : "#000000";
+    if (save) { try { localStorage.setItem("portfolio-appearance", mode); } catch (_) {} }
+  }
+  setTheme(root.dataset.theme === "light" ? "light" : "dark", false);
+  buttons.forEach(button => button.addEventListener("click", () => setTheme(button.dataset.mode, true)));
+})();
+</script>
 </body>
 </html>
