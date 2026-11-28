@@ -10,7 +10,7 @@
 
 ## Website
 
-A static portfolio built with HTML and CSS. It defaults to white and includes a black appearance option. The selected appearance is saved locally in the browser. The layout adapts to mobile and desktop screens.
+A static portfolio built with HTML and CSS. It uses a white background and black typography throughout. The layout adapts to mobile and desktop screens.
 
 Open `index.html` to view the site locally.
 
