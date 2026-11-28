@@ -1,26 +1,17 @@
-# Williams
+# Williams — Portfolio
 
-Software developer working on web and mobile applications, with an interest in application security and backend systems.
+[Live portfolio](https://shakur99z.github.io/) · [GitHub profile](https://github.com/Shakur99z)
 
 ## Selected work
 
-### SPERGY
-Cross-border exchange platform focused on Nigeria and South Africa, with digital asset exchange workflows. The project includes a mobile app, an admin dashboard and a backend for exchange operations. Currently in development.
+- [SPERGY](https://shakur99z.github.io/#spergy) — Cross-border currency exchange and digital asset workflows.
+- [OSAS / OS Enterprise](https://shakur99z.github.io/#osas) — E-commerce for technology and fragrances. [Storefront](https://osenterprise.store).
+- [SOTTLE](https://shakur99z.github.io/#sottle) — Service discovery, appointment booking and business management.
 
-Expo · React Native · NestJS · Next.js · PostgreSQL
+## Website
 
-### OSAS / OS Enterprise
-E-commerce storefront for technology and fragrances, with product discovery, shopping workflows and administration tools.
+A static portfolio built with HTML and CSS. It uses the system appearance preference and adapts to mobile and desktop screens.
 
-Next.js · TypeScript · Supabase
+Open `index.html` to view the site locally.
 
-[Visit storefront](https://osenterprise.store)
-
-### SOTTLE
-Web and mobile platform for service discovery, appointments and business management. Current work focuses on a consistent customer and business experience across mobile screens.
-
-Next.js · Expo · React Native · TypeScript
-
-## About this repository
-
-This repository contains the public portfolio website and project summaries. Application source code is maintained in separate private repositories.
+This public repository contains the portfolio website only. The application repositories are maintained separately and remain private.
